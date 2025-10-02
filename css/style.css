@@ -1,0 +1,40 @@
+@font-face {
+    font-family: clock;
+    src: url('/font/digital-7.ttf');
+}
+
+body{
+    background-color: black;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.central{
+    width: 600px;
+    background: rgba(24, 24, 24, 0.226);
+    backdrop-filter: blur(5px);
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.central div{
+    color: rgba(255, 165, 29, 0.87);
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.central span{
+    font-size: 120px;
+    color: rgba(255, 165, 29, 0.87);
+    font-family: clock;
+}
